@@ -1,4 +1,4 @@
 I am a sidebar!
 - [[Installation]]
-  - [[Installstaion#contribute#contribute]]
+  - [[Installation#contribute#contribute]]
 - [link to respository](https://github.com)
