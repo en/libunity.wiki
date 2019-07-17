@@ -1,6 +1,6 @@
 This is installation page of demo.
 ### Getting started
-Here's how to get started.For alternative methods go here.
+Here's how to get started.For alternative methods go [[here | Installation#aternative-methods]].
 ### Contribute
 For contributions see the Contributing guide.
 ### Alternative methods
